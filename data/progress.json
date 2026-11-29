@@ -373,7 +373,10 @@
     "3:77",
     "3:78",
     "3:79",
-    "3:80"
+    "3:80",
+    "3:81",
+    "3:82",
+    "3:83"
   ],
   "published_sections": [
     {
@@ -541,19 +544,19 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:78",
-      "3:79",
-      "3:80"
+      "3:81",
+      "3:82",
+      "3:83"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 77.949,
-    "visual_id": 38675832,
-    "visual_fingerprint": "f040663513550302",
+    "duration_seconds": 66.9,
+    "visual_id": 36443279,
+    "visual_fingerprint": "4c67acacec4ac250",
     "theme": "knowledge",
-    "visual_query": "old manuscript pages illuminated by soft sunlight, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-78-to-80-Cycle-1.mp4",
-    "published_sha256": "9f7c9b96f8bacbe41a8467cc715d686d1f3cb39d9baf40d86f3c9e35ea814af2"
+    "visual_query": "Islamic geometric architecture close up, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-81-to-83-Cycle-1.mp4",
+    "published_sha256": "b83627e3477c23161fe8f1d0238b24d16cec619c9156af0ccbc6fc78808cc00f"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -695,7 +698,8 @@
     28435597,
     35287109,
     39226573,
-    38675832
+    38675832,
+    36443279
   ],
   "theme_usage": {
     "guidance": 19,
@@ -703,7 +707,7 @@
     "justice": 6,
     "paradise": 4,
     "earth": 1,
-    "knowledge": 20,
+    "knowledge": 21,
     "worship": 6,
     "patience": 5,
     "warning": 5,
@@ -725,7 +729,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 139,
+  "published_count": 140,
   "history": [
     {
       "cycle": 1,
@@ -2604,6 +2608,20 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-78-to-80-Cycle-1.mp4",
       "published_sha256": "9f7c9b96f8bacbe41a8467cc715d686d1f3cb39d9baf40d86f3c9e35ea814af2",
       "created_at": "2026-11-28T16:35:51Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:81",
+        "3:82",
+        "3:83"
+      ],
+      "visual_id": 36443279,
+      "theme": "knowledge",
+      "visual_query": "Islamic geometric architecture close up, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-81-to-83-Cycle-1.mp4",
+      "published_sha256": "b83627e3477c23161fe8f1d0238b24d16cec619c9156af0ccbc6fc78808cc00f",
+      "created_at": "2026-11-29T16:42:37Z"
     }
   ],
   "visual_history": [
@@ -2745,7 +2763,8 @@
     28435597,
     35287109,
     39226573,
-    38675832
+    38675832,
+    36443279
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -2781,6 +2800,7 @@
     "191a1c1c080aa9dd",
     "000000404c262edd",
     "00007000e822cb85",
-    "f040663513550302"
+    "f040663513550302",
+    "4c67acacec4ac250"
   ]
 }
