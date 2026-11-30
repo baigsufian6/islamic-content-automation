@@ -376,7 +376,10 @@
     "3:80",
     "3:81",
     "3:82",
-    "3:83"
+    "3:83",
+    "3:84",
+    "3:85",
+    "3:86"
   ],
   "published_sections": [
     {
@@ -544,19 +547,19 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:81",
-      "3:82",
-      "3:83"
+      "3:84",
+      "3:85",
+      "3:86"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 66.9,
-    "visual_id": 36443279,
-    "visual_fingerprint": "4c67acacec4ac250",
-    "theme": "knowledge",
-    "visual_query": "Islamic geometric architecture close up, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-81-to-83-Cycle-1.mp4",
-    "published_sha256": "b83627e3477c23161fe8f1d0238b24d16cec619c9156af0ccbc6fc78808cc00f"
+    "duration_seconds": 74.71,
+    "visual_id": 39743888,
+    "visual_fingerprint": "1d5b531b66c00340",
+    "theme": "afterlife",
+    "visual_query": "mountain landscape under dramatic celestial light, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-84-to-86-Cycle-1.mp4",
+    "published_sha256": "e68fe5cc7ca029a5326bf674a2d8d9b897a7745a5351c6787afaccca187c86ed"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -699,7 +702,8 @@
     35287109,
     39226573,
     38675832,
-    36443279
+    36443279,
+    39743888
   ],
   "theme_usage": {
     "guidance": 19,
@@ -715,7 +719,7 @@
     "mercy": 21,
     "water": 2,
     "hope": 1,
-    "afterlife": 14,
+    "afterlife": 15,
     "revelation": 2,
     "remembrance": 3,
     "mortality": 5,
@@ -729,7 +733,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 140,
+  "published_count": 141,
   "history": [
     {
       "cycle": 1,
@@ -2622,6 +2626,20 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-81-to-83-Cycle-1.mp4",
       "published_sha256": "b83627e3477c23161fe8f1d0238b24d16cec619c9156af0ccbc6fc78808cc00f",
       "created_at": "2026-11-29T16:42:37Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:84",
+        "3:85",
+        "3:86"
+      ],
+      "visual_id": 39743888,
+      "theme": "afterlife",
+      "visual_query": "mountain landscape under dramatic celestial light, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-84-to-86-Cycle-1.mp4",
+      "published_sha256": "e68fe5cc7ca029a5326bf674a2d8d9b897a7745a5351c6787afaccca187c86ed",
+      "created_at": "2026-11-30T20:44:06Z"
     }
   ],
   "visual_history": [
@@ -2764,7 +2782,8 @@
     35287109,
     39226573,
     38675832,
-    36443279
+    36443279,
+    39743888
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -2801,6 +2820,7 @@
     "000000404c262edd",
     "00007000e822cb85",
     "f040663513550302",
-    "4c67acacec4ac250"
+    "4c67acacec4ac250",
+    "1d5b531b66c00340"
   ]
 }
