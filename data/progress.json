@@ -379,7 +379,12 @@
     "3:83",
     "3:84",
     "3:85",
-    "3:86"
+    "3:86",
+    "3:87",
+    "3:88",
+    "3:89",
+    "3:90",
+    "3:91"
   ],
   "published_sections": [
     {
@@ -547,19 +552,21 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:84",
-      "3:85",
-      "3:86"
+      "3:87",
+      "3:88",
+      "3:89",
+      "3:90",
+      "3:91"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 74.71,
-    "visual_id": 39743888,
-    "visual_fingerprint": "1d5b531b66c00340",
-    "theme": "afterlife",
-    "visual_query": "mountain landscape under dramatic celestial light, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-84-to-86-Cycle-1.mp4",
-    "published_sha256": "e68fe5cc7ca029a5326bf674a2d8d9b897a7745a5351c6787afaccca187c86ed"
+    "duration_seconds": 77.061,
+    "visual_id": 40951814,
+    "visual_fingerprint": "cbffffffbfacde30",
+    "theme": "repentance",
+    "visual_query": "soft light breaking through clouds over hills, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-87-to-91-Cycle-1.mp4",
+    "published_sha256": "55d157e1c52e40b45e5253642f1a2f0ca7c5a6c6f39a783bf0076a147ecefdb4"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -703,7 +710,8 @@
     39226573,
     38675832,
     36443279,
-    39743888
+    39743888,
+    40951814
   ],
   "theme_usage": {
     "guidance": 19,
@@ -715,7 +723,7 @@
     "worship": 6,
     "patience": 5,
     "warning": 5,
-    "repentance": 4,
+    "repentance": 5,
     "mercy": 21,
     "water": 2,
     "hope": 1,
@@ -733,7 +741,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 141,
+  "published_count": 142,
   "history": [
     {
       "cycle": 1,
@@ -2640,6 +2648,22 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-84-to-86-Cycle-1.mp4",
       "published_sha256": "e68fe5cc7ca029a5326bf674a2d8d9b897a7745a5351c6787afaccca187c86ed",
       "created_at": "2026-11-30T20:44:06Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:87",
+        "3:88",
+        "3:89",
+        "3:90",
+        "3:91"
+      ],
+      "visual_id": 40951814,
+      "theme": "repentance",
+      "visual_query": "soft light breaking through clouds over hills, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-87-to-91-Cycle-1.mp4",
+      "published_sha256": "55d157e1c52e40b45e5253642f1a2f0ca7c5a6c6f39a783bf0076a147ecefdb4",
+      "created_at": "2026-12-02T05:19:52Z"
     }
   ],
   "visual_history": [
@@ -2783,7 +2807,8 @@
     39226573,
     38675832,
     36443279,
-    39743888
+    39743888,
+    40951814
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -2821,6 +2846,7 @@
     "00007000e822cb85",
     "f040663513550302",
     "4c67acacec4ac250",
-    "1d5b531b66c00340"
+    "1d5b531b66c00340",
+    "cbffffffbfacde30"
   ]
 }
