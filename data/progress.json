@@ -392,7 +392,9 @@
     "3:96",
     "3:97",
     "3:98",
-    "3:99"
+    "3:99",
+    "3:100",
+    "3:101"
   ],
   "published_sections": [
     {
@@ -560,20 +562,18 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:96",
-      "3:97",
-      "3:98",
-      "3:99"
+      "3:100",
+      "3:101"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 73.77,
-    "visual_id": 34192611,
-    "visual_fingerprint": "63133ab25cf4c4c2",
+    "duration_seconds": 39.967,
+    "visual_id": 40837594,
+    "visual_fingerprint": "c8fce1e68690c2e2",
     "theme": "guidance",
-    "visual_query": "lantern illuminating a quiet stone passage, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-96-to-99-Cycle-1.mp4",
-    "published_sha256": "6232ae3fa83eb6bb4ee3d5279249db0298be83c1c864e89fdb46676b95ce80aa"
+    "visual_query": "mountain trail disappearing into morning mist, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-100-to-101-Cycle-1.mp4",
+    "published_sha256": "23b51b390b89381a5ee66fd00ff391ebbd9cacd53cce237c16e6e5ba017714cd"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -720,10 +720,11 @@
     39743888,
     40951814,
     40760791,
-    34192611
+    34192611,
+    40837594
   ],
   "theme_usage": {
-    "guidance": 20,
+    "guidance": 21,
     "creation": 7,
     "justice": 7,
     "paradise": 4,
@@ -750,7 +751,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 144,
+  "published_count": 145,
   "history": [
     {
       "cycle": 1,
@@ -2703,6 +2704,19 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-96-to-99-Cycle-1.mp4",
       "published_sha256": "6232ae3fa83eb6bb4ee3d5279249db0298be83c1c864e89fdb46676b95ce80aa",
       "created_at": "2026-12-04T16:58:39Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:100",
+        "3:101"
+      ],
+      "visual_id": 40837594,
+      "theme": "guidance",
+      "visual_query": "mountain trail disappearing into morning mist, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-100-to-101-Cycle-1.mp4",
+      "published_sha256": "23b51b390b89381a5ee66fd00ff391ebbd9cacd53cce237c16e6e5ba017714cd",
+      "created_at": "2026-12-05T16:45:51Z"
     }
   ],
   "visual_history": [
@@ -2849,7 +2863,8 @@
     39743888,
     40951814,
     40760791,
-    34192611
+    34192611,
+    40837594
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -2890,6 +2905,7 @@
     "1d5b531b66c00340",
     "cbffffffbfacde30",
     "d82284335ae698d1",
-    "63133ab25cf4c4c2"
+    "63133ab25cf4c4c2",
+    "c8fce1e68690c2e2"
   ]
 }
