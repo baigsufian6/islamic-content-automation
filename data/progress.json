@@ -404,7 +404,9 @@
     "3:108",
     "3:109",
     "3:110",
-    "3:111"
+    "3:111",
+    "3:112",
+    "3:113"
   ],
   "published_sections": [
     {
@@ -572,18 +574,18 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:110",
-      "3:111"
+      "3:112",
+      "3:113"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 38.478,
-    "visual_id": 27604234,
-    "visual_fingerprint": "0000008d2700d2f3",
-    "theme": "warning",
-    "visual_query": "powerful thunderstorm over distant mountains, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-110-to-111-Cycle-1.mp4",
-    "published_sha256": "446146e0f3a6aaa6ee67fee19c5f75f85ec415c1f8db9d6bb953aaf166927520"
+    "duration_seconds": 64.601,
+    "visual_id": 40479939,
+    "visual_fingerprint": "9e38fcb8595cd89e",
+    "theme": "worship",
+    "visual_query": "empty prayer space with warm natural light, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-112-to-113-Cycle-1.mp4",
+    "published_sha256": "0437cdb6532d951a0b9abac18afe2c1ee1cae823dda4414c00e67d63d91dfca2"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -734,7 +736,8 @@
     40837594,
     37400472,
     40677340,
-    27604234
+    27604234,
+    40479939
   ],
   "theme_usage": {
     "guidance": 22,
@@ -743,7 +746,7 @@
     "paradise": 4,
     "earth": 1,
     "knowledge": 21,
-    "worship": 6,
+    "worship": 7,
     "patience": 5,
     "warning": 6,
     "repentance": 5,
@@ -764,7 +767,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 148,
+  "published_count": 149,
   "history": [
     {
       "cycle": 1,
@@ -2773,6 +2776,19 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-110-to-111-Cycle-1.mp4",
       "published_sha256": "446146e0f3a6aaa6ee67fee19c5f75f85ec415c1f8db9d6bb953aaf166927520",
       "created_at": "2026-12-08T19:58:41Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:112",
+        "3:113"
+      ],
+      "visual_id": 40479939,
+      "theme": "worship",
+      "visual_query": "empty prayer space with warm natural light, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-112-to-113-Cycle-1.mp4",
+      "published_sha256": "0437cdb6532d951a0b9abac18afe2c1ee1cae823dda4414c00e67d63d91dfca2",
+      "created_at": "2026-12-09T23:03:51Z"
     }
   ],
   "visual_history": [
@@ -2923,7 +2939,8 @@
     40837594,
     37400472,
     40677340,
-    27604234
+    27604234,
+    40479939
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -2968,6 +2985,7 @@
     "c8fce1e68690c2e2",
     "c8e040f9f8e3fcb8",
     "6850f19c98ecf8b4",
-    "0000008d2700d2f3"
+    "0000008d2700d2f3",
+    "9e38fcb8595cd89e"
   ]
 }
