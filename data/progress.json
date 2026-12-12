@@ -410,7 +410,9 @@
     "3:114",
     "3:115",
     "3:116",
-    "3:117"
+    "3:117",
+    "3:118",
+    "3:119"
   ],
   "published_sections": [
     {
@@ -578,20 +580,18 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:114",
-      "3:115",
-      "3:116",
-      "3:117"
+      "3:118",
+      "3:119"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 79.804,
-    "visual_id": 41086054,
-    "visual_fingerprint": "9ee5322c62c945d4",
-    "theme": "judgment",
-    "visual_query": "intense sunrise over an empty landscape, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-114-to-117-Cycle-1.mp4",
-    "published_sha256": "41f9d46b6718a4eaa04c1a4ab23abaa38b2c5d3790bd9b90803659b951233b5c"
+    "duration_seconds": 66.664,
+    "visual_id": 33847362,
+    "visual_fingerprint": "810cc63b3f79c1c3",
+    "theme": "creation",
+    "visual_query": "timelapse clouds moving across a vast horizon, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-118-to-119-Cycle-1.mp4",
+    "published_sha256": "a1ca87bad653b2e0ae77b57ca7cbbd69c1803587d4374e0ecf6a16f1ab8539dd"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -744,11 +744,12 @@
     40677340,
     27604234,
     40479939,
-    41086054
+    41086054,
+    33847362
   ],
   "theme_usage": {
     "guidance": 22,
-    "creation": 7,
+    "creation": 8,
     "justice": 7,
     "paradise": 4,
     "earth": 1,
@@ -774,7 +775,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 150,
+  "published_count": 151,
   "history": [
     {
       "cycle": 1,
@@ -2811,6 +2812,19 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-114-to-117-Cycle-1.mp4",
       "published_sha256": "41f9d46b6718a4eaa04c1a4ab23abaa38b2c5d3790bd9b90803659b951233b5c",
       "created_at": "2026-12-11T01:00:19Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:118",
+        "3:119"
+      ],
+      "visual_id": 33847362,
+      "theme": "creation",
+      "visual_query": "timelapse clouds moving across a vast horizon, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-118-to-119-Cycle-1.mp4",
+      "published_sha256": "a1ca87bad653b2e0ae77b57ca7cbbd69c1803587d4374e0ecf6a16f1ab8539dd",
+      "created_at": "2026-12-12T01:04:13Z"
     }
   ],
   "visual_history": [
@@ -2963,7 +2977,8 @@
     40677340,
     27604234,
     40479939,
-    41086054
+    41086054,
+    33847362
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -3010,6 +3025,7 @@
     "6850f19c98ecf8b4",
     "0000008d2700d2f3",
     "9e38fcb8595cd89e",
-    "9ee5322c62c945d4"
+    "9ee5322c62c945d4",
+    "810cc63b3f79c1c3"
   ]
 }

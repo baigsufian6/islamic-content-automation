@@ -2615,5 +2615,22 @@
     "captions_file": "Surah-Ali-Imran-Chapter-3-Ayahs-114-to-117-Cycle-1.srt",
     "facebook_compatible": true,
     "created_at": "2026-12-11T01:00:19Z"
+  },
+  {
+    "status": "pending",
+    "video_file": "Surah-Ali-Imran-Chapter-3-Ayahs-118-to-119-Cycle-1.mp4",
+    "metadata_file": "Surah-Ali-Imran-Chapter-3-Ayahs-118-to-119-Cycle-1.json",
+    "published_sha256": "a1ca87bad653b2e0ae77b57ca7cbbd69c1803587d4374e0ecf6a16f1ab8539dd",
+    "cycle": 1,
+    "surah": "Ali 'Imran",
+    "chapter": 3,
+    "verse_keys": [
+      "3:118",
+      "3:119"
+    ],
+    "duration_seconds": 66.664,
+    "captions_file": "Surah-Ali-Imran-Chapter-3-Ayahs-118-to-119-Cycle-1.srt",
+    "facebook_compatible": true,
+    "created_at": "2026-12-12T01:04:13Z"
   }
 ]
