@@ -415,7 +415,12 @@
     "3:119",
     "3:120",
     "3:121",
-    "3:122"
+    "3:122",
+    "3:123",
+    "3:124",
+    "3:125",
+    "3:126",
+    "3:127"
   ],
   "published_sections": [
     {
@@ -583,19 +588,21 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:120",
-      "3:121",
-      "3:122"
+      "3:123",
+      "3:124",
+      "3:125",
+      "3:126",
+      "3:127"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 49.659,
-    "visual_id": 35853593,
-    "visual_fingerprint": "9898d8d894141414",
+    "duration_seconds": 75.624,
+    "visual_id": 34941038,
+    "visual_fingerprint": "330fcdccc13cd082",
     "theme": "patience",
-    "visual_query": "hourglass with sand falling in warm light, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-120-to-122-Cycle-1.mp4",
-    "published_sha256": "b4153324a5a616dfeec2b9ee9a658cebf9967538b5a5d511840514d8fb12369e"
+    "visual_query": "mist slowly moving across silent mountains, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-123-to-127-Cycle-1.mp4",
+    "published_sha256": "9835d4c70ea2b99666874347687a3d49cb3e1b02c30ce02bb722ebcdce3a6362"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -750,7 +757,8 @@
     40479939,
     41086054,
     33847362,
-    35853593
+    35853593,
+    34941038
   ],
   "theme_usage": {
     "guidance": 22,
@@ -760,7 +768,7 @@
     "earth": 1,
     "knowledge": 21,
     "worship": 7,
-    "patience": 6,
+    "patience": 7,
     "warning": 6,
     "repentance": 5,
     "mercy": 22,
@@ -780,7 +788,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 152,
+  "published_count": 153,
   "history": [
     {
       "cycle": 1,
@@ -2844,6 +2852,22 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-120-to-122-Cycle-1.mp4",
       "published_sha256": "b4153324a5a616dfeec2b9ee9a658cebf9967538b5a5d511840514d8fb12369e",
       "created_at": "2026-12-12T23:37:22Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:123",
+        "3:124",
+        "3:125",
+        "3:126",
+        "3:127"
+      ],
+      "visual_id": 34941038,
+      "theme": "patience",
+      "visual_query": "mist slowly moving across silent mountains, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-123-to-127-Cycle-1.mp4",
+      "published_sha256": "9835d4c70ea2b99666874347687a3d49cb3e1b02c30ce02bb722ebcdce3a6362",
+      "created_at": "2026-12-13T23:27:37Z"
     }
   ],
   "visual_history": [
@@ -2998,7 +3022,8 @@
     40479939,
     41086054,
     33847362,
-    35853593
+    35853593,
+    34941038
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -3047,6 +3072,7 @@
     "9e38fcb8595cd89e",
     "9ee5322c62c945d4",
     "810cc63b3f79c1c3",
-    "9898d8d894141414"
+    "9898d8d894141414",
+    "330fcdccc13cd082"
   ]
 }
