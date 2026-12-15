@@ -420,7 +420,10 @@
     "3:124",
     "3:125",
     "3:126",
-    "3:127"
+    "3:127",
+    "3:128",
+    "3:129",
+    "3:130"
   ],
   "published_sections": [
     {
@@ -588,21 +591,19 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:123",
-      "3:124",
-      "3:125",
-      "3:126",
-      "3:127"
+      "3:128",
+      "3:129",
+      "3:130"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 75.624,
-    "visual_id": 34941038,
-    "visual_fingerprint": "330fcdccc13cd082",
-    "theme": "patience",
-    "visual_query": "mist slowly moving across silent mountains, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-123-to-127-Cycle-1.mp4",
-    "published_sha256": "9835d4c70ea2b99666874347687a3d49cb3e1b02c30ce02bb722ebcdce3a6362"
+    "duration_seconds": 42.501,
+    "visual_id": 37340385,
+    "visual_fingerprint": "9999595168f8c830",
+    "theme": "mercy",
+    "visual_query": "sunlight entering a peaceful mosque through geometric windows, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-128-to-130-Cycle-1.mp4",
+    "published_sha256": "b0e87f424f0b6cb7f5117b4a211b53dedae403177c97d3fd82a32aa5fc4e1249"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -758,7 +759,8 @@
     41086054,
     33847362,
     35853593,
-    34941038
+    34941038,
+    37340385
   ],
   "theme_usage": {
     "guidance": 22,
@@ -771,7 +773,7 @@
     "patience": 7,
     "warning": 6,
     "repentance": 5,
-    "mercy": 22,
+    "mercy": 23,
     "water": 2,
     "hope": 1,
     "afterlife": 15,
@@ -788,7 +790,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 153,
+  "published_count": 154,
   "history": [
     {
       "cycle": 1,
@@ -2868,6 +2870,20 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-123-to-127-Cycle-1.mp4",
       "published_sha256": "9835d4c70ea2b99666874347687a3d49cb3e1b02c30ce02bb722ebcdce3a6362",
       "created_at": "2026-12-13T23:27:37Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:128",
+        "3:129",
+        "3:130"
+      ],
+      "visual_id": 37340385,
+      "theme": "mercy",
+      "visual_query": "sunlight entering a peaceful mosque through geometric windows, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-128-to-130-Cycle-1.mp4",
+      "published_sha256": "b0e87f424f0b6cb7f5117b4a211b53dedae403177c97d3fd82a32aa5fc4e1249",
+      "created_at": "2026-12-15T04:21:34Z"
     }
   ],
   "visual_history": [
@@ -3023,7 +3039,8 @@
     41086054,
     33847362,
     35853593,
-    34941038
+    34941038,
+    37340385
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -3073,6 +3090,7 @@
     "9ee5322c62c945d4",
     "810cc63b3f79c1c3",
     "9898d8d894141414",
-    "330fcdccc13cd082"
+    "330fcdccc13cd082",
+    "9999595168f8c830"
   ]
 }
