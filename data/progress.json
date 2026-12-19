@@ -440,7 +440,10 @@
     "3:144",
     "3:145",
     "3:146",
-    "3:147"
+    "3:147",
+    "3:148",
+    "3:149",
+    "3:150"
   ],
   "published_sections": [
     {
@@ -608,19 +611,19 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:145",
-      "3:146",
-      "3:147"
+      "3:148",
+      "3:149",
+      "3:150"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 71.079,
-    "visual_id": 41723015,
-    "visual_fingerprint": "c0c0c4c0f0f0d938",
+    "duration_seconds": 35.344,
+    "visual_id": 33679227,
+    "visual_fingerprint": "6c40a4e8fb687c7c",
     "theme": "afterlife",
-    "visual_query": "endless horizon disappearing into golden mist, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-145-to-147-Cycle-1.mp4",
-    "published_sha256": "937c3e37b3cec684085ae86f6cd92c44a672cde4484e6e6fc4f9052cfd8ddba9"
+    "visual_query": "vast dramatic horizon beneath powerful clouds, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-148-to-150-Cycle-1.mp4",
+    "published_sha256": "ffcfca46ecd73579edd437933a177c78eeb709466b2bc5b72b515cb595f7dc3b"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -781,7 +784,8 @@
     41588389,
     26747599,
     39298879,
-    41723015
+    41723015,
+    33679227
   ],
   "theme_usage": {
     "guidance": 22,
@@ -797,7 +801,7 @@
     "mercy": 24,
     "water": 2,
     "hope": 1,
-    "afterlife": 16,
+    "afterlife": 17,
     "revelation": 2,
     "remembrance": 3,
     "mortality": 5,
@@ -811,7 +815,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 158,
+  "published_count": 159,
   "history": [
     {
       "cycle": 1,
@@ -2966,6 +2970,20 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-145-to-147-Cycle-1.mp4",
       "published_sha256": "937c3e37b3cec684085ae86f6cd92c44a672cde4484e6e6fc4f9052cfd8ddba9",
       "created_at": "2026-12-18T14:37:58Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:148",
+        "3:149",
+        "3:150"
+      ],
+      "visual_id": 33679227,
+      "theme": "afterlife",
+      "visual_query": "vast dramatic horizon beneath powerful clouds, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-148-to-150-Cycle-1.mp4",
+      "published_sha256": "ffcfca46ecd73579edd437933a177c78eeb709466b2bc5b72b515cb595f7dc3b",
+      "created_at": "2026-12-19T13:47:24Z"
     }
   ],
   "visual_history": [
@@ -3126,7 +3144,8 @@
     41588389,
     26747599,
     39298879,
-    41723015
+    41723015,
+    33679227
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -3181,6 +3200,7 @@
     "fdfce303d29d3c63",
     "6c39120552e26522",
     "63dffff17df2f0f8",
-    "c0c0c4c0f0f0d938"
+    "c0c0c4c0f0f0d938",
+    "6c40a4e8fb687c7c"
   ]
 }
