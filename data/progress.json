@@ -447,7 +447,9 @@
     "3:151",
     "3:152",
     "3:153",
-    "3:154"
+    "3:154",
+    "3:155",
+    "3:156"
   ],
   "published_sections": [
     {
@@ -615,17 +617,18 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:154"
+      "3:155",
+      "3:156"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 68.258,
-    "visual_id": 40432597,
-    "visual_fingerprint": "81491838f9f970f2",
+    "duration_seconds": 61.179,
+    "visual_id": 34983650,
+    "visual_fingerprint": "2e2608402801e586",
     "theme": "mortality",
-    "visual_query": "quiet path disappearing into evening mist, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayah-154-Cycle-1.mp4",
-    "published_sha256": "3c30e15860e17d28693076a74854ec4cbd2ef418a3e2c649cb9b46ccef3cf100"
+    "visual_query": "moon rising over a silent desert, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-155-to-156-Cycle-1.mp4",
+    "published_sha256": "ced97673fb0fa8b66af2b9556245f7592e212669f4786562b9cfd95dd5c61d8b"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -790,7 +793,8 @@
     33679227,
     41027856,
     35466692,
-    40432597
+    40432597,
+    34983650
   ],
   "theme_usage": {
     "guidance": 22,
@@ -809,7 +813,7 @@
     "afterlife": 18,
     "revelation": 2,
     "remembrance": 3,
-    "mortality": 7,
+    "mortality": 8,
     "judgment": 4,
     "gratitude": 1,
     "trials": 2,
@@ -820,7 +824,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 162,
+  "published_count": 163,
   "history": [
     {
       "cycle": 1,
@@ -3026,6 +3030,19 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayah-154-Cycle-1.mp4",
       "published_sha256": "3c30e15860e17d28693076a74854ec4cbd2ef418a3e2c649cb9b46ccef3cf100",
       "created_at": "2026-12-22T15:32:14Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:155",
+        "3:156"
+      ],
+      "visual_id": 34983650,
+      "theme": "mortality",
+      "visual_query": "moon rising over a silent desert, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-155-to-156-Cycle-1.mp4",
+      "published_sha256": "ced97673fb0fa8b66af2b9556245f7592e212669f4786562b9cfd95dd5c61d8b",
+      "created_at": "2026-12-23T15:28:00Z"
     }
   ],
   "visual_history": [
@@ -3190,7 +3207,8 @@
     33679227,
     41027856,
     35466692,
-    40432597
+    40432597,
+    34983650
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -3249,6 +3267,7 @@
     "6c40a4e8fb687c7c",
     "80c0e0f0f8186cea",
     "03050f07d0e00181",
-    "81491838f9f970f2"
+    "81491838f9f970f2",
+    "2e2608402801e586"
   ]
 }
