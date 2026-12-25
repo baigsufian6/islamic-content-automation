@@ -2868,5 +2868,24 @@
     "captions_file": "Surah-Ali-Imran-Chapter-3-Ayahs-157-to-160-Cycle-1.srt",
     "facebook_compatible": true,
     "created_at": "2026-12-24T15:21:09Z"
+  },
+  {
+    "status": "pending",
+    "video_file": "Surah-Ali-Imran-Chapter-3-Ayahs-161-to-164-Cycle-1.mp4",
+    "metadata_file": "Surah-Ali-Imran-Chapter-3-Ayahs-161-to-164-Cycle-1.json",
+    "published_sha256": "0d6714db7b897423fccf815310fc87eb7153b40162baa096d17dbc047fe4ebcf",
+    "cycle": 1,
+    "surah": "Ali 'Imran",
+    "chapter": 3,
+    "verse_keys": [
+      "3:161",
+      "3:162",
+      "3:163",
+      "3:164"
+    ],
+    "duration_seconds": 67.553,
+    "captions_file": "Surah-Ali-Imran-Chapter-3-Ayahs-161-to-164-Cycle-1.srt",
+    "facebook_compatible": true,
+    "created_at": "2026-12-25T15:27:04Z"
   }
 ]
