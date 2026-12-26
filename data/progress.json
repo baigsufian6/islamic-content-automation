@@ -457,7 +457,11 @@
     "3:161",
     "3:162",
     "3:163",
-    "3:164"
+    "3:164",
+    "3:165",
+    "3:166",
+    "3:167",
+    "3:168"
   ],
   "published_sections": [
     {
@@ -625,20 +629,20 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:161",
-      "3:162",
-      "3:163",
-      "3:164"
+      "3:165",
+      "3:166",
+      "3:167",
+      "3:168"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 67.553,
-    "visual_id": 39137891,
-    "visual_fingerprint": "000000c07032f0a4",
-    "theme": "afterlife",
-    "visual_query": "endless desert horizon at dawn, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-161-to-164-Cycle-1.mp4",
-    "published_sha256": "0d6714db7b897423fccf815310fc87eb7153b40162baa096d17dbc047fe4ebcf"
+    "duration_seconds": 76.748,
+    "visual_id": 41863037,
+    "visual_fingerprint": "c0e0e0e020600cf0",
+    "theme": "mortality",
+    "visual_query": "quiet sunset disappearing behind distant mountains, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-165-to-168-Cycle-1.mp4",
+    "published_sha256": "90e7fe1eb5e0b633113eb2ffc1d99ab9be49035643a94c2bc6b8ab7d8c145023"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -806,7 +810,8 @@
     40432597,
     34983650,
     41863023,
-    39137891
+    39137891,
+    41863037
   ],
   "theme_usage": {
     "guidance": 22,
@@ -825,7 +830,7 @@
     "afterlife": 19,
     "revelation": 2,
     "remembrance": 3,
-    "mortality": 8,
+    "mortality": 9,
     "judgment": 4,
     "gratitude": 1,
     "trials": 2,
@@ -836,7 +841,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 165,
+  "published_count": 166,
   "history": [
     {
       "cycle": 1,
@@ -3085,6 +3090,21 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-161-to-164-Cycle-1.mp4",
       "published_sha256": "0d6714db7b897423fccf815310fc87eb7153b40162baa096d17dbc047fe4ebcf",
       "created_at": "2026-12-25T15:27:04Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:165",
+        "3:166",
+        "3:167",
+        "3:168"
+      ],
+      "visual_id": 41863037,
+      "theme": "mortality",
+      "visual_query": "quiet sunset disappearing behind distant mountains, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-165-to-168-Cycle-1.mp4",
+      "published_sha256": "90e7fe1eb5e0b633113eb2ffc1d99ab9be49035643a94c2bc6b8ab7d8c145023",
+      "created_at": "2026-12-26T14:40:07Z"
     }
   ],
   "visual_history": [
@@ -3252,7 +3272,8 @@
     40432597,
     34983650,
     41863023,
-    39137891
+    39137891,
+    41863037
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -3314,6 +3335,7 @@
     "81491838f9f970f2",
     "2e2608402801e586",
     "00a0c0e0e0a0a0ac",
-    "000000c07032f0a4"
+    "000000c07032f0a4",
+    "c0e0e0e020600cf0"
   ]
 }
