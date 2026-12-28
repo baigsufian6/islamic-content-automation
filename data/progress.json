@@ -464,7 +464,11 @@
     "3:168",
     "3:169",
     "3:170",
-    "3:171"
+    "3:171",
+    "3:172",
+    "3:173",
+    "3:174",
+    "3:175"
   ],
   "published_sections": [
     {
@@ -632,19 +636,20 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:169",
-      "3:170",
-      "3:171"
+      "3:172",
+      "3:173",
+      "3:174",
+      "3:175"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 42.397,
-    "visual_id": 37924253,
-    "visual_fingerprint": "004292280204517a",
-    "theme": "provision",
-    "visual_query": "lush agricultural valley under morning light, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-169-to-171-Cycle-1.mp4",
-    "published_sha256": "3012a4701d1acad8db2b744491b43b99db7b402ad52910c1ac31b6cb70381645"
+    "duration_seconds": 65.123,
+    "visual_id": 37328615,
+    "visual_fingerprint": "bfa7bded5f7be838",
+    "theme": "gratitude",
+    "visual_query": "warm sunlight across peaceful countryside, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-172-to-175-Cycle-1.mp4",
+    "published_sha256": "361aa1bd335a0db1a868a66c9e5d783f805024736e484f4c38ca55ed6f94f6eb"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -814,7 +819,8 @@
     41863023,
     39137891,
     41863037,
-    37924253
+    37924253,
+    37328615
   ],
   "theme_usage": {
     "guidance": 22,
@@ -835,7 +841,7 @@
     "remembrance": 3,
     "mortality": 9,
     "judgment": 4,
-    "gratitude": 1,
+    "gratitude": 2,
     "trials": 2,
     "provision": 3,
     "reflection": 2,
@@ -844,7 +850,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 167,
+  "published_count": 168,
   "history": [
     {
       "cycle": 1,
@@ -3122,6 +3128,21 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-169-to-171-Cycle-1.mp4",
       "published_sha256": "3012a4701d1acad8db2b744491b43b99db7b402ad52910c1ac31b6cb70381645",
       "created_at": "2026-12-27T15:01:50Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:172",
+        "3:173",
+        "3:174",
+        "3:175"
+      ],
+      "visual_id": 37328615,
+      "theme": "gratitude",
+      "visual_query": "warm sunlight across peaceful countryside, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-172-to-175-Cycle-1.mp4",
+      "published_sha256": "361aa1bd335a0db1a868a66c9e5d783f805024736e484f4c38ca55ed6f94f6eb",
+      "created_at": "2026-12-28T18:31:47Z"
     }
   ],
   "visual_history": [
@@ -3291,7 +3312,8 @@
     41863023,
     39137891,
     41863037,
-    37924253
+    37924253,
+    37328615
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -3355,6 +3377,7 @@
     "00a0c0e0e0a0a0ac",
     "000000c07032f0a4",
     "c0e0e0e020600cf0",
-    "004292280204517a"
+    "004292280204517a",
+    "bfa7bded5f7be838"
   ]
 }
