@@ -2943,5 +2943,23 @@
     "captions_file": "Surah-Ali-Imran-Chapter-3-Ayahs-172-to-175-Cycle-1.srt",
     "facebook_compatible": true,
     "created_at": "2026-12-28T18:31:47Z"
+  },
+  {
+    "status": "pending",
+    "video_file": "Surah-Ali-Imran-Chapter-3-Ayahs-176-to-178-Cycle-1.mp4",
+    "metadata_file": "Surah-Ali-Imran-Chapter-3-Ayahs-176-to-178-Cycle-1.json",
+    "published_sha256": "4cc7b23e6adf2c310bbafc34c920202215bf81e400f42cd1b9ec50153300457b",
+    "cycle": 1,
+    "surah": "Ali 'Imran",
+    "chapter": 3,
+    "verse_keys": [
+      "3:176",
+      "3:177",
+      "3:178"
+    ],
+    "duration_seconds": 53.864,
+    "captions_file": "Surah-Ali-Imran-Chapter-3-Ayahs-176-to-178-Cycle-1.srt",
+    "facebook_compatible": true,
+    "created_at": "2026-12-29T16:10:52Z"
   }
 ]

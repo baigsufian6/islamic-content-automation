@@ -468,7 +468,10 @@
     "3:172",
     "3:173",
     "3:174",
-    "3:175"
+    "3:175",
+    "3:176",
+    "3:177",
+    "3:178"
   ],
   "published_sections": [
     {
@@ -636,20 +639,19 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:172",
-      "3:173",
-      "3:174",
-      "3:175"
+      "3:176",
+      "3:177",
+      "3:178"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 65.123,
-    "visual_id": 37328615,
-    "visual_fingerprint": "bfa7bded5f7be838",
-    "theme": "gratitude",
-    "visual_query": "warm sunlight across peaceful countryside, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-172-to-175-Cycle-1.mp4",
-    "published_sha256": "361aa1bd335a0db1a868a66c9e5d783f805024736e484f4c38ca55ed6f94f6eb"
+    "duration_seconds": 53.864,
+    "visual_id": 19061721,
+    "visual_fingerprint": "f8f0f0f0d8e2ec26",
+    "theme": "afterlife",
+    "visual_query": "dramatic sunrise over vast empty landscape, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-176-to-178-Cycle-1.mp4",
+    "published_sha256": "4cc7b23e6adf2c310bbafc34c920202215bf81e400f42cd1b9ec50153300457b"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -820,7 +822,8 @@
     39137891,
     41863037,
     37924253,
-    37328615
+    37328615,
+    19061721
   ],
   "theme_usage": {
     "guidance": 22,
@@ -836,7 +839,7 @@
     "mercy": 25,
     "water": 2,
     "hope": 1,
-    "afterlife": 19,
+    "afterlife": 20,
     "revelation": 2,
     "remembrance": 3,
     "mortality": 9,
@@ -850,7 +853,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 168,
+  "published_count": 169,
   "history": [
     {
       "cycle": 1,
@@ -3143,6 +3146,20 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-172-to-175-Cycle-1.mp4",
       "published_sha256": "361aa1bd335a0db1a868a66c9e5d783f805024736e484f4c38ca55ed6f94f6eb",
       "created_at": "2026-12-28T18:31:47Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:176",
+        "3:177",
+        "3:178"
+      ],
+      "visual_id": 19061721,
+      "theme": "afterlife",
+      "visual_query": "dramatic sunrise over vast empty landscape, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-176-to-178-Cycle-1.mp4",
+      "published_sha256": "4cc7b23e6adf2c310bbafc34c920202215bf81e400f42cd1b9ec50153300457b",
+      "created_at": "2026-12-29T16:10:52Z"
     }
   ],
   "visual_history": [
@@ -3313,7 +3330,8 @@
     39137891,
     41863037,
     37924253,
-    37328615
+    37328615,
+    19061721
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -3378,6 +3396,7 @@
     "000000c07032f0a4",
     "c0e0e0e020600cf0",
     "004292280204517a",
-    "bfa7bded5f7be838"
+    "bfa7bded5f7be838",
+    "f8f0f0f0d8e2ec26"
   ]
 }
