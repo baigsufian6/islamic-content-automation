@@ -473,7 +473,11 @@
     "3:177",
     "3:178",
     "3:179",
-    "3:180"
+    "3:180",
+    "3:181",
+    "3:182",
+    "3:183",
+    "3:184"
   ],
   "published_sections": [
     {
@@ -641,18 +645,20 @@
   "last_section": {
     "cycle": 1,
     "verse_keys": [
-      "3:179",
-      "3:180"
+      "3:181",
+      "3:182",
+      "3:183",
+      "3:184"
     ],
     "surah": "Ali 'Imran",
     "chapter": 3,
-    "duration_seconds": 60.526,
-    "visual_id": 39054616,
-    "visual_fingerprint": "00042070cebfbf7f",
-    "theme": "afterlife",
-    "visual_query": "powerful clouds opening above distant mountains, cinematic natural landscape, subtle movement",
-    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-179-to-180-Cycle-1.mp4",
-    "published_sha256": "3537dfd23517e6da628d355066dd8bde168fb4eedfa44399ce8ddf7ae811be9a"
+    "duration_seconds": 75.442,
+    "visual_id": 41909324,
+    "visual_fingerprint": "9a453bb496869391",
+    "theme": "justice",
+    "visual_query": "geometric Islamic architecture in perfect symmetry, cinematic natural landscape, subtle movement",
+    "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-181-to-184-Cycle-1.mp4",
+    "published_sha256": "425ca4cf3ac0f910b660e952743e4bd66f51497b3e78100c56966e9cb8f34800"
   },
   "schema_version": 4,
   "used_pexels_ids": [
@@ -825,12 +831,13 @@
     37924253,
     37328615,
     19061721,
-    39054616
+    39054616,
+    41909324
   ],
   "theme_usage": {
     "guidance": 22,
     "creation": 8,
-    "justice": 7,
+    "justice": 8,
     "paradise": 6,
     "earth": 1,
     "knowledge": 21,
@@ -855,7 +862,7 @@
     "trust": 1
   },
   "completed_cycles": [],
-  "published_count": 170,
+  "published_count": 171,
   "history": [
     {
       "cycle": 1,
@@ -3175,6 +3182,21 @@
       "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-179-to-180-Cycle-1.mp4",
       "published_sha256": "3537dfd23517e6da628d355066dd8bde168fb4eedfa44399ce8ddf7ae811be9a",
       "created_at": "2026-12-30T15:45:20Z"
+    },
+    {
+      "cycle": 1,
+      "verse_keys": [
+        "3:181",
+        "3:182",
+        "3:183",
+        "3:184"
+      ],
+      "visual_id": 41909324,
+      "theme": "justice",
+      "visual_query": "geometric Islamic architecture in perfect symmetry, cinematic natural landscape, subtle movement",
+      "published_file": "Surah-Ali-Imran-Chapter-3-Ayahs-181-to-184-Cycle-1.mp4",
+      "published_sha256": "425ca4cf3ac0f910b660e952743e4bd66f51497b3e78100c56966e9cb8f34800",
+      "created_at": "2026-12-31T15:58:58Z"
     }
   ],
   "visual_history": [
@@ -3347,7 +3369,8 @@
     37924253,
     37328615,
     19061721,
-    39054616
+    39054616,
+    41909324
   ],
   "visual_hashes": [
     "823171dbd0f4d133",
@@ -3414,6 +3437,7 @@
     "004292280204517a",
     "bfa7bded5f7be838",
     "f8f0f0f0d8e2ec26",
-    "00042070cebfbf7f"
+    "00042070cebfbf7f",
+    "9a453bb496869391"
   ]
 }
